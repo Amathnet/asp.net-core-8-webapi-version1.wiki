@@ -1,4 +1,4 @@
-"...the **go to** statement should be abolished..." [[1]](#1).
+"...the **go to** statement should be abolished..." [Bibliography][[1]](#1).
 
 
 
