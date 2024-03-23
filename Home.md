@@ -5,7 +5,7 @@ Wichtig: Alles muss auf einer Seite sein.
 
 
 # Concepts and features
-Ich richte mich nach der offiziellen ASP.NET [Dokumentation](#https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0) von Microsoft
+Ich richte mich nach der offiziellen ASP.NET [Dokumentation](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0) von Microsoft
 
 
 
