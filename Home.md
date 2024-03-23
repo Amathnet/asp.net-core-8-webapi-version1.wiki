@@ -2,6 +2,9 @@ In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and 
 
 # Mein Wiki
 
+- [Kapitel 1: Einführung](#kapitel-1-einführung)
+- [Kapitel 2: Methoden](#kapitel-2-methoden)
+
 ## Kapitel 1: Einführung
 
 Hier ist der Inhalt für das erste Kapitel[[1]](#1).
