@@ -5,7 +5,7 @@ In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and 
 # Chapter 1
 
 ## TODO
-- [ ] [Bibliography](#bibliography)
+- [x] [Bibliography](#bibliography)
 
 In this chapter I introduce some well known Web Frameworks at the end I explain why I choose ASP.NET Core
 
