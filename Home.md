@@ -25,3 +25,6 @@ Dies ist ein Beispieltext, der eine Quelle zitiert.[[1]](#1)
 Dijkstra, E. W. (1968). 
 Go to statement considered harmful. 
 Communications of the ACM, 11(3), 147-148.
+
+<a id="2">[2]</a>
+{{Cite book| publisher = Vieweg| isbn = 978-3-528-04248-6| last = Gerhard Schnell| first = Konrad Hoyer| title = Mikrocomputer-Interfacefibel| location = Braunschweig/Wiesbaden| date = 1984}}
