@@ -1,4 +1,3 @@
-## References
 <a id="1">[1]</a> 
 Dijkstra, E. W. (1968). 
 Go to statement considered harmful. 
