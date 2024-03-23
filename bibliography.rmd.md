@@ -1,1 +1,3 @@
---- bibliography: Pfad/zur/deiner/bibliography.bib ---
+--- 
+bibliography: Pfad/zur/deiner/bibliography.bib
+---
