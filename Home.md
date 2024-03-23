@@ -11,8 +11,7 @@ Ich richte mich nach der offiziellen ASP.NET [Dokumentation](#asp-net-docu) von 
 
 <a id="bibliography"></a>
 # Literaturverzeichnis 
-<a id="1">[1]</a> Quelle
+<a id="1">[1]</a> Quelle 1
 
 # Sonstige verlinkungen
-Hier steht später eine Quelle
 <a id="asp-net-docu"></a> https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0
