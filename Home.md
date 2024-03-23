@@ -5,28 +5,27 @@ Wichtig: Alles muss auf einer Seite sein.
 
 
 # Concepts and features
-Ich richte mich nach der offiziellen ASP.NET [Dokumentation](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0) von Microsoft.
+Ich richte mich teilweise nach der offiziellen ASP.NET [Dokumentation](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0) von Microsoft.
 
 ## Hosten und Bereitstellen
 
-In diesem Kapitel geht es um das Veröffentlichen der ASP.NET Core-App und das Hosten dieser auf einem Kestrel-Server mit Nginx als Prozess-Manager und  
-Reverseproxyserver.
+In diesem Kapitel geht es um das Veröffentlichen der ASP.NET Core-App und das Hosten dieser.
 
 !TODO! Vorläufige Auswahl: Nginx unter Linux als Reverseproxyserver für Kestrel
 
 ## Server
 
-In diesem Kapitel geht es um die Webserverimplementierungen in ASP.NET Core, insbesondere um den Kestrel-Server. 
+In diesem Kapitel geht es um die Webserverimplementierungen in ASP.NET Core. 
 
 !TODO! Vorläufige Auswahl: Kestrel
 
 ## Datenbank
 
-In diesem Kapitel geht es um die Auswahl der Datenbank, warum MySQl als Datenbank verwendet wird und warum Entity Framework Core für den Datenbankzugriff verwendet wird.
+In diesem Kapitel geht es um die Auswahl der Datenbank und den Zugriff.
 
 !TODO! Vorläufige Auswahl: MySQL; Entity Framework Core
 
-
+## Sicherheit und Identität
 
 <a id="bibliography"></a>
 # Literaturverzeichnis 
