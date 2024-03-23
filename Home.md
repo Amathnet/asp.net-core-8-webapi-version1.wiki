@@ -1,7 +1,7 @@
 # Anker und Zitieren
 Wichtig: Der Anker muss auf der gleichen Seite sein.
-Anker [Literaturverzeichnis](#bibliography)
-Zitieren [[1]](#1)
+* Anker [Literaturverzeichnis](#bibliography)
+* Zitieren [[1]](#1)
 
 <a id="bibliography"></a>
 # Literaturverzeichnis 
