@@ -1,5 +1,5 @@
 # Anker und Zitieren
-Wichtig: Der Anker muss auf der gleichen Seite sein.
+Wichtig: Alles muss auf einer Seite sein.
 * Anker [Literaturverzeichnis](#bibliography)
 * Zitieren [[1]](#1)
 
