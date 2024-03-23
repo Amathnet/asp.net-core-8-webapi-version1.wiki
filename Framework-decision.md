@@ -1,10 +1,6 @@
 "...the **go to** statement should be abolished..." [[1]](#1).
 
-## References
-<a id="1">[1]</a> 
-Dijkstra, E. W. (1968). 
-Go to statement considered harmful. 
-Communications of the ACM, 11(3), 147-148.
+
 
 In this chapter I introduce some well known Web Frameworks at the end I explain why I choose ASP.NET Core
 
