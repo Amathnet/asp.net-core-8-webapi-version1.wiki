@@ -27,4 +27,12 @@ Go to statement considered harmful.
 Communications of the ACM, 11(3), 147-148.
 
 <a id="2">[2]</a>
-{{Cite book| publisher = Vieweg| isbn = 978-3-528-04248-6| last = Gerhard Schnell| first = Konrad Hoyer| title = Mikrocomputer-Interfacefibel| location = Braunschweig/Wiesbaden| date = 1984}}
+@book{gerhard_schnell_mikrocomputer-interfacefibel_1984,
+	address = {Braunschweig/Wiesbaden},
+	title = {Mikrocomputer-{Interfacefibel}},
+	isbn = {978-3-528-04248-6},
+	publisher = {Vieweg},
+	author = {Gerhard Schnell, Konrad Hoyer},
+	year = {1984},
+	file = {DeWiki > Polling (Informatik):C\:\\Users\\i9CORE\\Zotero\\storage\\IZWLHK64\\Polling_(Informatik).html:text/html},
+}
