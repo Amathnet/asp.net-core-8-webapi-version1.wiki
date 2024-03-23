@@ -2,7 +2,7 @@ In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and 
 
 # TODO
 ```[tasklist]
-- [x] [Bibliography](#bibliography)
+- [] [Bibliography](#bibliography)
 ```
 # Chapter 1
 
