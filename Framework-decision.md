@@ -1,7 +1,7 @@
 In this chapter I introduce some well known Web Frameworks at the end I explain why I choose ASP.NET Core
 
 # ASP.NET Core
-
+Dies ist ein Beispieltext, der eine Quelle zitiert.[^1]
 
 # Node.js
 
@@ -27,3 +27,5 @@ In this chapter I introduce some well known Web Frameworks at the end I explain 
 # Flask
 
 # Angular
+
+[^1]: Siehe John Doe, *Example Book Title*, 2022.
