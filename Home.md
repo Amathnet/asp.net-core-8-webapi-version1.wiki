@@ -1,18 +1,14 @@
 In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and build a Web API and Client step by step.
 
-
+##x TODO
+- [] [Bibliography](#bibliography)
 
 # Chapter 1
-
-
 
 In this chapter I introduce some well known Web Frameworks at the end I explain why I choose ASP.NET Core
 
 ## ASP.NET Core
 Dies ist ein Beispieltext, der eine Quelle zitiert.[[1]](#1)
-
-##x TODO
-- [x] [Bibliography](#bibliography)
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.   
 
