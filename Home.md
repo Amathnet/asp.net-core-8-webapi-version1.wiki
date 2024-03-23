@@ -14,13 +14,13 @@ Reverseproxyserver.
 
 !TODO! Vorläufige Auswahl: Nginx unter Linux als Reverseproxyserver für Kestrel
 
-## Servers
+## Server
 
 In diesem Kapitel geht es um die Webserverimplementierungen in ASP.NET Core, insbesondere um den Kestrel-Server. 
 
 !TODO! Vorläufige Auswahl: Kestrel
 
-## Datenbanken
+## Datenbank
 
 In diesem Kapitel geht es um die Auswahl der Datenbank, warum MySQl als Datenbank verwendet wird und warum Entity Framework Core für den Datenbankzugriff verwendet wird.
 
