@@ -4,7 +4,7 @@ Wichtig: Der Anker muss auf der gleichen Seite sein.
 
 # Zitieren
 Wichtig: Der Anker muss auf der gleichen Seite sein.
-Diese Zeile erhält eine Zitierung [[1]](#1)
+<!-- Beispiel --> [[1]](#1)
 
 <a id="bibliography"></a>
 # Literaturverzeichnis 
