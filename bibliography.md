@@ -1,4 +1,9 @@
 # Literaturverzeichnis
 
-1. John Doe. *Example Book Title*. Publisher, Year. [Link](http://example.com)
-2. Jane Smith. *Another Example Book*. Publisher, Year.
+---
+title: "BibTeX references in R Markdown"
+author: "John Doe"
+date: '2022-07-19'
+bibliography: bibliography.bib
+output: html_document
+---
