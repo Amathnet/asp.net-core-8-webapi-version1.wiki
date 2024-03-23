@@ -19,7 +19,7 @@ ASP.NET Core
 - Blazor lets you use C# in the browser alongside JavaScript
 - Ability to host on the following: Kestrel, IIS, HTTP.sys, Nginx, Apache, Docker
 - A unified story for migrating almost any modern Database (ASP.NET Core Entity Framework) !! Beispiel für gängige DAtenbanken nennen !!
-- 
+[[1]](#1)
 
 <a id="bibliography"></a>
 ## Bibliography 
