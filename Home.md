@@ -20,6 +20,12 @@ In diesem Kapitel geht es um die Webserverimplementierungen in ASP.NET Core, ins
 
 !TODO! Vorläufige Auswahl: Kestrel
 
+## Datenbanken
+
+In diesem Kapitel geht es um die Auswahl der Datenbank, warum MySQl als Datenbank verwendet wird und warum Entity Framework Core für den Datenbankzugriff verwendet wird.
+
+!TODO! Vorläufige Auswahl: MySQL; Entity Framework Core
+
 
 
 <a id="bibliography"></a>
