@@ -132,7 +132,7 @@ At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergr
 
 ## Next.js
 
-## Bibliography {#bibliography}
+## Bibliography <a id="bibliography"></a>
 
 <a id="1">[1]</a> 
 Dijkstra, E. W. (1968). 
