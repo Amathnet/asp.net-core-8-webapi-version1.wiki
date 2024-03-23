@@ -1,7 +1,7 @@
 In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and build a Web API and Client step by step.
 
 # TODO
-- [ ] <a href="#bibliography" style="text-decoration:none;">Bibliography</a>
+- [ ] [Bibliography](#bibliography)
 
 # Chapter 1
 
