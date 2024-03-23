@@ -1,7 +1,7 @@
 In this wiki, I want to explain why I chose ASP.NET CORE as a web framework and build a Web API and Client step by step.
 
 # TODO
-- [ ] [Bibliography]
+- [ ] [Bibliography](#bibliography)
 
 # Chapter 1
 
@@ -22,7 +22,7 @@ Dies ist ein Beispieltext, der eine Quelle zitiert.[[1]](#1)
 
 ## Next.js
 
-## Bibliography
+## Bibliography {#bibliography}
 
 <a id="1">[1]</a> 
 Dijkstra, E. W. (1968). 
