@@ -14,7 +14,7 @@ Dies ist ein Beispieltext, der eine Quelle zitiert.[@smith2005]
 
 # Next.js
 
-
+Weitere Informationen finden Sie in unserem [Literaturverzeichnis](bibliography.bib).
 
 
 # Gatsby
