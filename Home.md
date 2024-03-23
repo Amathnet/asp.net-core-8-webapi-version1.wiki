@@ -21,7 +21,8 @@ ASP.NET Core
 - A unified story for migrating almost any modern Database (ASP.NET Core Entity Framework) !! Beispiel für gängige DAtenbanken nennen !!
 - 
 
-## Bibliography <a id="bibliography"></a>
+<a id="bibliography"></a>
+## Bibliography 
 
 <a id="1">[1]</a> 
 https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-8.0
